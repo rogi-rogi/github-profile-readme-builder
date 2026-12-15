@@ -18,8 +18,9 @@
 
 ## 시작하기
 
-<!-- GitHub Pages 배포 후 여기에 [편집기 열기](https://rogi-rogi.github.io/github-profile-readme-builder/) 링크를 추가하세요. -->
-저장소에서 **Code → Download ZIP**을 선택해 압축을 풀고, 폴더 안의 `index.html`을 브라우저에서 여세요.
+[**GitHub Pages에서 편집기 열기 ↗**](https://rogi-rogi.github.io/github-profile-readme-builder/)
+
+컴퓨터에서 직접 실행하려면 저장소에서 **Code → Download ZIP**을 선택해 압축을 풀고, 폴더 안의 `index.html`을 브라우저에서 여세요.
 
 1. 공개 프로필을 함께 보려면 **GitHub 아이디**를 입력하고 Enter를 누릅니다. 바로 편집하려면 이 단계를 건너뛰세요.
 2. 화면 오른쪽의 화살표를 눌러 **사이드 패널**을 엽니다. 카테고리와 필터로 목록을 좁히거나 검색창에 키워드를 입력해 원하는 아이템을 찾습니다.
