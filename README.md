@@ -1,6 +1,6 @@
 # GitHub Profile README Builder
 
-[![버전 이력](https://img.shields.io/badge/v1.0.0-Unreleased-64748b)](#버전-이력)
+[![버전 이력](https://img.shields.io/badge/version-v1.0.0-0969da)](#버전-이력)
 [![PolyForm Noncommercial License 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-8250df)](./LICENSE)
 ![JavaScript](https://img.shields.io/badge/JavaScript-222222?logo=javascript)
 ![GitHub REST API](https://img.shields.io/badge/GitHub-REST_API-0969da?logo=github)
@@ -49,7 +49,7 @@
 
 ## 버전 이력
 
-### v1.0.0 · 첫 공개 준비 중
+### v1.0.0 · GitHub Pages 첫 공개
 
 - **프로필 미리보기** — GitHub 아이디로 공개 프로필을 불러와 작성 중인 README와 나란히 볼 수 있습니다.
 - **아이템 탐색** — 12개 카테고리에서 배너, 로고, 위젯 등을 검색하고 원작과 이용 조건을 확인할 수 있습니다.
@@ -65,7 +65,3 @@
 ## 라이선스
 
 이 프로젝트에서 직접 작성한 소스 코드에는 [PolyForm Noncommercial License 1.0.0](./LICENSE)이 적용됩니다. 비상업적 목적으로 코드를 사용·수정·재배포할 수 있습니다. 재배포할 때는 라이선스 원문이나 [공식 링크](https://polyformproject.org/licenses/noncommercial/1.0.0)를 포함하고, 원작자가 지정한 `Required Notice:` 문구가 있다면 함께 전달해 주세요.
-
-**개인 GitHub 프로필이나 취업용 포트폴리오를 만들기 위해 이 빌더를 사용하는 것을 명시적으로 허용합니다.** 빌더 자체를 판매하거나 이 코드를 기반으로 유료 서비스를 운영하는 등 상업적 이용은 허용하지 않습니다.
-
-배너, 로고, 위젯 등 제3자의 저작물에는 각 원작자의 이용 조건이 적용됩니다. README에 넣기 전에 [자료와 출처](#자료와-출처)를 참고해 해당 자료의 이용 조건을 확인해 주세요.
