@@ -1,6 +1,22 @@
 'use strict';
 {
  const {rows}=window.catalogInventory;
+ const capsule='https://github.com/kyechan99/capsule-render';
+ for(const [title,type,height,colors,section] of [
+  ['바다 물결','waving',64,'06B6D4,6366F1','footer'],
+  ['노을 파도','wave',56,'FB7185,FBBF24','header'],
+  ['민트 아치','egg',48,'14B8A6,A3E635','footer'],
+  ['보랏빛 사선','slice',38,'7C3AED,EC4899','header'],
+  ['얼음 톱니','shark',36,'2563EB,22D3EE','footer'],
+  ['산호색 둥근 선','cylinder',8,'F97316,DB2777','header'],
+  ['새벽 수평선','rect',4,'0EA5E9,8B5CF6','header'],
+  ['숲 그라데이션','soft',14,'059669,84CC16','header']
+ ]){
+  rows.push({tab:'decor',type:'Capsule Render',title,source:capsule,
+   url:'https://capsule-render.vercel.app/api?type='+type+'&height='+height+'&section='+section+'&color=0:'+colors.replace(',',',100:'),
+   tags:'구분선 그라데이션 gradient divider '+type,
+   usage:'color의 두 색상 코드와 height 값을 바꿔 색과 높이를 조절할 수 있어요.'});
+ }
  for(const [title,color,lines] of [
   ['첫인사','0284C7','Hello, world!;Welcome to my GitHub'],
   ['터미널 자기소개','16A34A','%24 whoami;%3E Full-stack developer;%24 cat interests.txt;%3E Open source and coffee'],
@@ -33,6 +49,11 @@
   pixel('banners','Pixel Profile','픽셀 아트 · '+title,'examples/gallery/'+theme+'/banner.svg','게임 레트로 pixel art '+theme);
  }
  pixel('banners','Pixel Profile','픽셀 아트 · 방문 감사','examples/footer.svg','게임 레트로 pixel art footer thanks');
+ pixel('decor','Pixel Profile','픽셀 아트 구분선','examples/divider.svg','게임 레트로 pixel art');
+ const signal=examples('saroo98/profile-signal-kit','95f7eb5ffdb90e2d177988f8fbe1bd22a2919239');
+ for(const [key,title] of Object.entries({calm:'잔잔한 신호',circuit:'회로',pulse:'맥박'})){
+  signal('decor','Profile Signal Kit',title,'assets/divider-'+key+'.svg','애니메이션 구분선 '+key);
+ }
  const kit=examples('MohabHindawy/readme-kit','5afde010dcc8e30b0af9720c236dcb85f1e51387');
  for(const [key,title] of Object.entries({terminal:'터미널 접속',fastfetch:'시스템 정보',ambient:'앰비언트', 'sci-fi':'아케이드 게임'})){
   kit('banners','Readme Kit',title,'assets/'+key+'.svg','애니메이션 배너 '+key);
@@ -48,6 +69,31 @@
   for(const [key,name] of Object.entries(headers)){
    elements('banners','Profile Elements · '+label,name+' · '+label,'assets/headers/header-'+key+'-'+theme+'.svg',
     '배너 header '+key+' '+theme,'이름과 소개가 고정된 예시입니다. 원작의 Header Builder에서 내용을 바꾼 뒤 생성한 SVG 주소로 교체하세요.');
+  }
+ }
+ const dividers={
+  ants:'개미 행렬',braille:'점자',contrib:'기여 달력',dinkus:'별표 장식',elevation:'고도 그래프',
+  helix:'이중 나선',morse:'모스 부호',notch:'홈',rail:'레일',ruler:'눈금자',stitch:'바느질',trace:'회로 패턴',waveform:'파형'
+ };
+ for(const [key,name] of Object.entries(dividers)){
+  elements('decor','Profile Elements',name,'assets/dividers/divider-'+key+'.svg','구분선 divider '+key,'원작의 SVG 구분선입니다.');
+ }
+
+ const feline=examples('d4dev9/readme-feline-kit','99849b4ed6e0166b4947d1b09c80466b85a1b0e6');
+ for(const [key,name] of Object.entries({'git-paw-nodes':'Git 그래프','paw-trail':'발자국','sleeping-cat':'잠자는 고양이','triple-paw':'세 발자국'})){
+  feline('decor','Feline Kit',name,'assets/separators/'+key+'-divider.svg','고양이 cat paw '+key,'고양이 테마의 SVG 구분선입니다.');
+ }
+
+ const shapes=examples('andraswebcode/shape-dividers','d68e5ca5a423c2aff02860423633fdbd35f8c357','CC0 1.0');
+ const patterns={
+  clouds:'구름',drops:'물방울','sea-waves-pattern':'바다 물결','triangle-pattern':'톱니',
+  'waves-pattern-asymmetrical':'비대칭 물결','waves-pattern':'잔물결'
+ };
+ for(const [key,name] of Object.entries(patterns)){
+  for(const suffix of ['','-opacity']){
+   if(suffix&&(key==='drops'||key==='triangle-pattern'))continue;
+   shapes('decor','Shape Dividers',name+(suffix?' · 반투명':' · 검정'),'svg/'+key+suffix+'.svg',
+    '구분선 패턴 '+key,'검은색 도형이 잘 보이는 밝은 배경에 추천합니다.');
   }
  }
 
