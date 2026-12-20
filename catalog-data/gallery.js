@@ -100,7 +100,7 @@ function render(append=false){
   enableDrag(b,{row:r});
   const wrap=create('div');
   wrap.className='choice';
-  if(active==='motion'&&['Work Culture (HD Visuals)','레터링'].includes(r.type))wrap.classList.add('wide-art');
+  if(active==='motion'&&['Work Culture (HD Visuals)','레터링','Koi Pond','Git Bonsai','Readme SVG Kit'].includes(r.type))wrap.classList.add('wide-art');
   const info=create('button','ⓘ');
   info.className='more';
   info.setAttribute('aria-label',r.title+' 상세·출처');

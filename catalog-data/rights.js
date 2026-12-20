@@ -13,6 +13,7 @@ function assetTerms(r){
  const terms=(label,url=source)=>({label,url});
  if(r.licenseLabel)return terms(r.licenseLabel,r.licenseUrl);
  if(r.licenseUrl)return terms(r.iconHeight?'기술 로고 · 원작 및 브랜드 이용 조건':'원작 저장소 · MIT · 상표권 별도',r.licenseUrl);
+ if(repo==='microsoft/fluentui-emoji-animated')return terms('Microsoft Fluent Emoji · MIT',r.source+'/blob/main/LICENSE');
  if(c){
   if(r.p==='simple-icons'){
    const logo=brandByKey.get(r.title);

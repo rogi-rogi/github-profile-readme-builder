@@ -32,6 +32,36 @@
    tags:'움직이는 타이핑 자기소개 배너 '+lines,
    usage:'lines= 뒤의 예시 문구를 내 소개로 바꾸세요. 문장은 세미콜론(;)으로 구분하고 공백은 +로 입력하세요.'});
  }
+ const repo='microsoft/fluentui-emoji-animated';
+ const revision='daa0365c09795789ed2bc6e8b228c97736cb6669';
+ for(const [title,name,hasVariant] of [
+  ['로켓','Rocket'],['로봇','Robot'],['버그','Bug'],['두뇌','Brain'],
+  ['눈','Eyes'],['번개','High voltage'],['불꽃','Fire'],['빛나는 별','Glowing star'],
+  ['별똥별','Shooting star'],['고리 행성','Ringed planet'],['무지개','Rainbow'],['파도','Water wave'],
+  ['파티 폭죽','Party popper'],['뛰는 하트','Beating heart'],['유령','Ghost'],['외계인','Alien'],
+  ['검은 고양이','Black cat'],['강아지','Dog'],['여우','Fox'],['판다','Panda'],
+  ['펭귄','Penguin'],['문어','Octopus'],['꿀벌','Honeybee'],['유니콘','Unicorn'],
+  ...[
+   ['손 흔들기', 'Waving hand'],['글쓰기', 'Writing hand'],['박수', 'Clapping hands'],
+   ['악수', 'Handshake'],['손 하트', 'Heart hands'],['엄지 척', 'Thumbs up'],
+   ['브이', 'Victory hand'],['오케이', 'Ok hand'],['만세', 'Raising hands'],
+   ['행운', 'Crossed fingers'],['힘내기', 'Flexed biceps'],['벌컨 인사', 'Vulcan salute'],
+   ['전화', 'Call me hand'],['두 손 모으기', 'Folded hands'],['두 손 펼치기', 'Open hands'],
+   ['손가락 하트', 'Hand with index finger and thumb crossed'],['아래 가리키기', 'Backhand index pointing down'],['왼쪽 가리키기', 'Backhand index pointing left'],
+   ['오른쪽 가리키기', 'Backhand index pointing right'],['위 가리키기', 'Backhand index pointing up'],['우주 비행사', 'Astronaut'],
+   ['예술가', 'Artist'],['과학자', 'Scientist'],['선생님', 'Teacher'],
+   ['학생', 'Student'],['탐정', 'Detective'],['닌자', 'Ninja'],
+   ['정비사', 'Mechanic'],['회사원', 'Office worker'],['조종사', 'Pilot'],
+   ['소방관', 'Firefighter'],['요리사', 'Cook'],['가수', 'Singer'],
+   ['농부', 'Farmer'],['스노보더', 'Snowboarder'],['스키 선수', 'Skier'],
+  ].map(([title,name])=>[title,name,true])
+ ]){
+  const file=name.toLowerCase().replaceAll(' ','_')+(hasVariant?'_animated_default.png':'_animated.png');
+  rows.push({tab:'motion',type:hasVariant?'Microsoft Fluent Emoji · 손짓과 인물':'Microsoft Fluent Emoji',title,source:'https://github.com/'+repo,
+   url:'https://media.githubusercontent.com/media/'+repo+'/'+revision+'/assets/'+encodeURIComponent(name)+(hasVariant?'/Default':'')+'/animated/'+file,
+   tags:'이모지 동적 애니메이션 움직이는 아이콘 장식 apng '+name,
+   usage:'Microsoft의 움직이는 이모지입니다. 원본은 256×256px이며 일부 파일은 2MB를 넘습니다. MIT 라이선스의 저작권 고지를 함께 확인하세요.'});
+ }
 }
 
 {
@@ -57,6 +87,19 @@
  const kit=examples('MohabHindawy/readme-kit','5afde010dcc8e30b0af9720c236dcb85f1e51387');
  for(const [key,title] of Object.entries({terminal:'터미널 접속',fastfetch:'시스템 정보',ambient:'앰비언트', 'sci-fi':'아케이드 게임'})){
   kit('banners','Readme Kit',title,'assets/'+key+'.svg','애니메이션 배너 '+key);
+ }
+ const nexus=examples('Tryboy869/SVG-animations','a3e1f694f0f2ccd05ee84ebaad3fe0916fbe7879');
+ for(const [group,items] of Object.entries({
+  actions:{check:'체크',plus:'더하기'},communication:{bell:'알림',mail:'메일'},
+  data:{chart:'차트',code:'코드',database:'데이터베이스'},files:{download:'다운로드',upload:'업로드'},
+  media:{camera:'카메라',pause:'일시 정지',play:'재생',volume:'음량'},
+  navigation:{home:'홈',menu:'메뉴',search:'검색'},
+  settings:{lock:'잠금',settings:'설정',sliders:'조절',user:'사용자'},
+  shopping:{cart:'장바구니','credit-card':'카드',package:'패키지',tag:'태그'},social:{share:'공유',star:'별'}
+ })){
+  for(const [key,title] of Object.entries(items)){
+   nexus('motion','Nexus Studio · 움직이는 아이콘',title,'templates/icons/'+group+'/icon-'+key+'-animated.svg','animated icon '+group+' '+key);
+  }
  }
  const elements=examples('TMHSDigital/GitHub-Profile-Elements','bd067d900e60381ca9b957dd20a8719bd3b03177');
  const themesById={night:'야간',paper:'종이',ember:'불씨'};
@@ -127,4 +170,14 @@
  for(const [key,title] of Object.entries({'aws-data-pipeline':'AWS 데이터 파이프라인','realtime-fraud-pipeline':'실시간 이상 거래 탐지','store-sales-forecasting':'판매량 예측','webflux-task-manager':'WebFlux 작업 관리'})){
   flow('banners','Flowbanner',title,'examples/'+key+'.svg',animationTags+'개발 흐름도 mermaid '+key,'스페인어로 작성된 원작 예시입니다. 원작 도구에서 Mermaid 흐름도를 바꿔 나만의 배너를 만들 수 있어요.');
  }
+ const pond=examples('AdithyaHerath/koi-Pond','33adc36d20c42bfc78d290581b6ba3497dbc7e80');
+ for(const [key,title] of Object.entries({young:'어린 잉어',elder:'달빛 잉어',dragon:'용'})){
+  pond('motion','Koi Pond','연못 · '+title,'assets/'+key+'.svg',animationTags+'잉어 물고기 기여 koi fish '+key,activityNote);
+ }
+ const tree=examples('Appnice/git-bonsai','f575b108352f00b76c221a6a03bf2be83377f1ad');
+ for(const [key,title] of Object.entries({sapling:'묘목',reference:'기본',polyglot:'여러 언어',org:'조직',dormant:'휴면기',anthropics:'Anthropics'})){
+  tree('motion','Git Bonsai','분재 · '+title,'docs/gallery/'+key+'_state.gif',animationTags+'나무 커밋 tree gif '+key,activityNote);
+ }
+ const terminal=examples('cagatyllc/readme-svg-kit','50a526a93798e169a75224bd24ed7da918ceaf66');
+ terminal('motion','Readme SVG Kit','터미널 실행 과정','assets/demo.svg',animationTags+'terminal npm demo');
 }
