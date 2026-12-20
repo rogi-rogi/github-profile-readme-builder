@@ -101,6 +101,10 @@
    nexus('motion','Nexus Studio · 움직이는 아이콘',title,'templates/icons/'+group+'/icon-'+key+'-animated.svg','animated icon '+group+' '+key);
   }
  }
+ for(const [key,title] of Object.entries({javascript:'JavaScript',nodejs:'Node.js',python:'Python',react:'React',typescript:'TypeScript',discord:'Discord',email:'이메일'})){
+  const group=['discord','email'].includes(key)?'social':'tech';
+  nexus('badges','Nexus Studio · 움직이는 배지',title,'templates/badges/'+group+'/'+key+'-badge.svg','애니메이션 badge '+group+' '+key);
+ }
  const elements=examples('TMHSDigital/GitHub-Profile-Elements','bd067d900e60381ca9b957dd20a8719bd3b03177');
  const themesById={night:'야간',paper:'종이',ember:'불씨'};
  const headers={
@@ -123,6 +127,22 @@
  }
 
  const feline=examples('d4dev9/readme-feline-kit','99849b4ed6e0166b4947d1b09c80466b85a1b0e6');
+ const catBadges={
+  github:'gh-cat-lover gh-cat-reviewed gh-cat-supervised gh-code-and-purr gh-coffee-and-purrs gh-docs-cat-audited gh-paw-checks gh-pr-purr-approved gh-prs-cat-friendly gh-purr-mode gh-zero-bugs meow-mode',
+  pills:'cat-lover cat-nap-required certified-cat-person code-and-purr feline-friendly meow-approved orange-cat-energy purr-mode sleepy-cat'
+ };
+ for(const [style,keys] of Object.entries(catBadges)){
+  for(const key of keys.split(' ')){
+   const name=key.replace(/^gh-/,'').replaceAll('-',' ');
+   feline('badges','Feline Kit · 고양이',name+' · '+style,'assets/badges/'+style+'/badge-'+key+'.svg',
+    '고양이 냥이 cat badge '+key,'고양이를 주제로 한 장식용 배지입니다.');
+  }
+ }
+ const paws='black-cat black-cream black-pink brown-tabby calico coral-aqua gray-cat lavender-butter matcha-rose mint-sky orange-cat peach-pink siamese sky-cream tuxedo vanilla-peach white-cat';
+ for(const key of paws.split(' ')){
+  feline('badges','Feline Kit · 발바닥','고양이 발바닥 · '+key.replaceAll('-',' '),'assets/icons/paw-3d-'+key+'.svg',
+   'cat paw 발자국 '+key,'원본 크기가 120×120px인 고양이 발바닥 장식입니다.');
+ }
  for(const [key,name] of Object.entries({'git-paw-nodes':'Git 그래프','paw-trail':'발자국','sleeping-cat':'잠자는 고양이','triple-paw':'세 발자국'})){
   feline('decor','Feline Kit',name,'assets/separators/'+key+'-divider.svg','고양이 cat paw '+key,'고양이 테마의 SVG 구분선입니다.');
  }
