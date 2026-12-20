@@ -14,6 +14,10 @@ function exampleFor(row){
  const url=row.url;
  if(!url)return {markdown:sourceMarkdown(row),url:null};
  const imageUrl=url.replaceAll(' ','%20').replaceAll('(','%28').replaceAll(')','%29');
+ if(row.iconHeight){
+  const alt=row.title.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+  return {markdown:'<img src="'+imageUrl+'" alt="'+alt+'" height="'+row.iconHeight+'">',url:imageUrl};
+ }
  const title=row.title.replace(/[\\[\]]/g,'\\$&');
  const markdown=row.tab==='emoji'&&row.snippet?row.snippet:'!['+title+']('+imageUrl+')';
  return {markdown,url:imageUrl};
