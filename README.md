@@ -1,6 +1,6 @@
 # GitHub Profile README Builder
 
-[![버전 이력](https://img.shields.io/badge/version-v1.0.0-0969da)](#버전-이력)
+[![버전 이력](https://img.shields.io/badge/version-v1.1.0-0969da)](#버전-이력)
 [![PolyForm Noncommercial License 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-8250df)](./LICENSE)
 ![JavaScript](https://img.shields.io/badge/JavaScript-222222?logo=javascript)
 ![GitHub REST API](https://img.shields.io/badge/GitHub-REST_API-0969da?logo=github)
@@ -48,6 +48,12 @@
 텍스트 박스에 `**안녕하세요**`라고 입력하면 결과 파일에도 `**안녕하세요**`만 들어갑니다. 박스 테두리나 이동 버튼 같은 편집용 요소는 빠지고, 섹션 제목과 구분선은 Markdown으로 남습니다. 나중에 GitHub에서 직접 한 줄만 고치고 싶을 때도 이 편집기를 다시 열 필요가 없습니다.
 
 ## 버전 이력
+
+### v1.1.0 · 아이템 카탈로그 확장
+
+- **아이템 1,018개 추가** — 기술 로고 661개, 이미지 배너 100개, 움직이는 이미지 96개, 활동 위젯 77개, 배지 45개, 구분선 39개를 추가했습니다.
+- **애니메이션 콘텐츠 확장** — 움직이는 기술 로고, 타이핑 효과, 픽셀 아트, 날씨와 계절을 표현하는 배너 등 다양한 스타일을 선택할 수 있습니다.
+- **출처 및 이용 조건 보강** — 새로 추가한 자료의 원작 링크와 라이선스 정보를 정리했습니다.
 
 ### v1.0.0 · GitHub Pages 첫 공개
 
