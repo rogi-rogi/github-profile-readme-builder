@@ -105,6 +105,21 @@
   const group=['discord','email'].includes(key)?'social':'tech';
   nexus('badges','Nexus Studio · 움직이는 배지',title,'templates/badges/'+group+'/'+key+'-badge.svg','애니메이션 badge '+group+' '+key);
  }
+ for(const [key,title] of Object.entries({'api-integration':'API 연동','architecture-diagram':'서비스 구조','ci-cd-flow':'CI/CD','contribution-flow':'기여 과정','deployment-pipeline':'배포 파이프라인'})){
+  nexus('widgets','Nexus Studio · 개발 흐름도',title,'templates/workflow/'+key+'.svg','workflow diagram '+key);
+ }
+ const graph=examples('Ashutosh00710/github-readme-activity-graph','ac2deae3056472010f5bf38906287edaa84b97d5');
+ const themes={
+  svg:'aqua coral default dracula elegant espresso github-compact github-dark-dimmed github-dark github gotham gruvbox lucent material-palenight monokai noctis-minimus nord one-dark react-dark redical rogue synthwave-84 xcode',
+  png:'arctic chartreuse cobalt github-light green high-contrast material merko minimal modern-lilac nightowl react tokyo-day tokyo-night vue'
+ };
+ for(const [ext,names] of Object.entries(themes)){
+  for(const theme of names.split(' ')){
+   graph('widgets','GitHub Readme Activity Graph','활동 그래프 · '+theme,'asset/'+theme+'.'+ext,'커밋 기여 통계 테마 contributions stats',
+    '원작의 고정 예시입니다. 내 활동을 표시하려면 원작의 그래프 URL에 username으로 GitHub 아이디를 지정하고 theme에 '+theme+' 값을 넣으세요.');
+  }
+ }
+
  const elements=examples('TMHSDigital/GitHub-Profile-Elements','bd067d900e60381ca9b957dd20a8719bd3b03177');
  const themesById={night:'야간',paper:'종이',ember:'불씨'};
  const headers={
@@ -112,10 +127,21 @@
   label:'라벨',postmark:'우편 소인',punchcard:'천공 카드',receipt:'영수증',saveslot:'게임 저장 슬롯',
   shell:'터미널',signal:'신호',skyline:'도시 야경',spectrum:'스펙트럼',swatch:'색상표',transit:'노선도'
  };
+ const animations={
+  available:'작업 가능 상태',blocks:'주간 커밋',buildlog:'빌드 로그',commit:'브랜치 병합',equalizer:'음악 이퀄라이저',
+  fetch:'시스템 정보',focus:'집중 타이머',gitlog:'Git 기록',kanban:'칸반 보드',marquee:'기술 스택 전광판',
+  odometer:'커밋 카운터',progress:'학습 진행률',pullrequest:'풀 리퀘스트',radar:'위치 레이더',
+  splitflap:'출발 안내판',typing:'타이핑 자기소개',uptime:'가동 시간'
+ };
  for(const [theme,label] of Object.entries(themesById)){
   for(const [key,name] of Object.entries(headers)){
    elements('banners','Profile Elements · '+label,name+' · '+label,'assets/headers/header-'+key+'-'+theme+'.svg',
     '배너 header '+key+' '+theme,'이름과 소개가 고정된 예시입니다. 원작의 Header Builder에서 내용을 바꾼 뒤 생성한 SVG 주소로 교체하세요.');
+  }
+  if(theme==='ember')continue;
+  for(const [key,name] of Object.entries(animations)){
+   elements('widgets','Profile Elements · 애니메이션',name+' · '+label,'assets/animated/anim-'+key+'-'+theme+'.svg',
+    'animated 움직이는 위젯 '+key+' '+theme,'문구와 수치가 고정된 애니메이션 예시입니다. 내 정보를 넣으려면 원본 SVG를 수정해 저장한 뒤 이미지 주소를 교체하세요.');
   }
  }
  const dividers={
