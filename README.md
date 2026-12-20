@@ -1,6 +1,6 @@
 # GitHub Profile README Builder
 
-[![버전 이력](https://img.shields.io/badge/version-v1.1.0-0969da)](#버전-이력)
+[![업데이트 이력](https://img.shields.io/badge/version-v1.1.0-0969da)](#업데이트-이력)
 [![PolyForm Noncommercial License 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-8250df)](./LICENSE)
 ![JavaScript](https://img.shields.io/badge/JavaScript-222222?logo=javascript)
 ![GitHub REST API](https://img.shields.io/badge/GitHub-REST_API-0969da?logo=github)
@@ -47,7 +47,7 @@
 
 텍스트 박스에 `**안녕하세요**`라고 입력하면 결과 파일에도 `**안녕하세요**`만 들어갑니다. 박스 테두리나 이동 버튼 같은 편집용 요소는 빠지고, 섹션 제목과 구분선은 Markdown으로 남습니다. 나중에 GitHub에서 직접 한 줄만 고치고 싶을 때도 이 편집기를 다시 열 필요가 없습니다.
 
-## 버전 이력
+## 업데이트 이력
 
 ### v1.1.0 · 아이템 카탈로그 확장
 
